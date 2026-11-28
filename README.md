@@ -84,7 +84,7 @@ The project follows an end-to-end data analytics workflow, starting with raw ret
 |---|---|
 | `DASHBOARD-supply-chain.pbix` | Completed power bi dashboard |
 | `dashboard1.png` | Preview of the dashboard |
-| `table1-dataata.png` | Preview of the source data |
+| `table1,2,3,4-data.png` | Preview of the source data |
 | `README.md` | Project documentation |
 
 ## How to Download and Use
@@ -98,3 +98,22 @@ The project follows an end-to-end data analytics workflow, starting with raw ret
 
 ## Tools and Skills
 
+**Tools:**
+
+- MySQL – Database Management
+- SQL – Data Cleaning, Validation & Analysis
+- Microsoft Power BI – Dashboard Development
+- Power Query – Data Transformation
+- DAX – Measures and KPI Calculations
+- Microsoft Excel – Data Handling
+
+**Technical Skills:**
+
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Validation
+- SQL Joins & Aggregate Functions
+- Data Visualisation
+- Business Intelligence
+- KPI Development
+- Analytical Reporting
