@@ -78,3 +78,23 @@ The project follows an end-to-end data analytics workflow, starting with raw ret
 - DAX measures and interactive visualisations.
 - Drill-down and cross-filtering for detailed analysis.
 
+## Files Included
+
+| File | Description |
+|---|---|
+| `DASHBOARD-supply-chain.pbix` | Completed power bi dashboard |
+| `dashboard1.png` | Preview of the dashboard |
+| `table1-dataata.png` | Preview of the source data |
+| `README.md` | Project documentation |
+
+## How to Download and Use
+
+1. Download `DASHBOARD-supply-chain.pbix`.
+2. Open the powerbi file using Microsoft Powerbi.
+3. Navigate to the dashboard worksheet.
+4. Use the available filters and slicers to explore the results.
+
+[Download the Powerbi Dashboard](DASHBOARD-supply-chain.pbix)
+
+## Tools and Skills
+
