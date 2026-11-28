@@ -45,7 +45,7 @@ The project focuses on three major areas:
 - Customer demographics and ratings
 Transforming retail business data into meaningful insights to understand sales trends, customer purchasing patterns, product profitability and inventory performance, supporting data-driven business decisions.
 
-## **From Data to Dashboard**
+## From Data to Dashboard
 The project follows an end-to-end data analytics workflow, starting with raw retail data and transforming it into meaningful business insights through MySQL and Power BI.
 ## Project workflow:
 - Data Collection:Gathered retail business data containing customer details, product information, sales transactions and inventory records.
@@ -67,3 +67,14 @@ The project follows an end-to-end data analytics workflow, starting with raw ret
 ![Source Data](table3-data.png)
 - Tabledata4
 ![Source Data](table4-data.png)
+
+### Dashboard Features
+- Interactive KPI cards for Revenue, Profit, Orders and Customers.
+- Sales and profitability analysis by product category.
+- Customer segmentation by age and gender.
+- Product-wise inventory performance analysis.
+- Sales channel performance comparison.
+- Dynamic slicers for Year, Month, Quarter and Product Category.
+- DAX measures and interactive visualisations.
+- Drill-down and cross-filtering for detailed analysis.
+
